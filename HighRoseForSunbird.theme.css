@@ -1,0 +1,250 @@
+/**
+ * @name HighRose
+ * @description pathetic and dark, but still pink
+ * @author Dimu
+ * @version 1.0.0
+ * @source https://github.com/pdimu/discord
+ * @mode dark
+ * @param bg_0 color #11070a background: deepest
+ * @param bg_1 color #14080b background: chat
+ * @param bg_2 color #1e0f13 background: panels
+ * @param bg_3 color #28161b background: cards
+ * @param bg_4 color #321e23 background: popouts
+ * @param bg_5 color #3d262c background: raised, borders
+ * @param neutral color #594046 secondary buttons
+ * @param neutral_pressed color #4d353a secondary buttons, pressed
+ * @param text_1 color #efdee1 text: primary
+ * @param text_2 color #d6c2c5 text: secondary
+ * @param text_3 color #524447 text: disabled
+ * @param accent color #713345 accent: buttons
+ * @param accent_pressed color #551d2e accent: buttons, pressed
+ * @param on_accent color #ffd9e0 accent: text and icons
+ * @param accent_text color #ffb1c3 accent: text
+ * @param link color #ef8fa8 links
+ * @param danger color #ffb4ab danger: text
+ * @param danger_bg color #93000a danger: container
+ * @param danger_pressed color #730006 danger: container, pressed
+ * @param on_danger color #ffdad6 danger: text on container
+ * @param positive color #4fd48b positive: text
+ * @param positive_bg color #1d5128 positive: container
+ * @param positive_pressed color #13401d positive: container, pressed
+ * @param on_positive color #b8f1ba positive: text on container
+ * @param warning color #edbd92 warning: text
+ */
+
+:root {
+	/* surfaces */
+	--background-base-lowest: var(--param-bg_0);
+	--background-base-lower: var(--param-bg_2);
+	--background-base-low: var(--param-bg_1);
+	--background-secondary-alt: var(--param-bg_3);
+	--background-surface-high: var(--param-bg_3);
+	--background-surface-higher: var(--param-bg_4);
+	--background-surface-highest: var(--param-bg_4);
+	--bg-surface-raised: var(--param-bg_4);
+	--background-floating: var(--param-bg_4);
+	--background-accent: var(--param-bg_5);
+	--background-brand: var(--param-accent);
+	--background-scrim: #000000b2;
+	--background-scrim-lightbox: #000000e6;
+	--home-background: var(--param-bg_1);
+	--chat-background-default: var(--param-bg_1);
+	--modal-background: var(--param-bg_1);
+	--modal-footer-background: var(--param-bg_2);
+	--card-background-default: var(--param-bg_3);
+	--card-primary-bg: var(--param-bg_4);
+	--card-secondary-bg: var(--param-bg_2);
+	--input-background-default: var(--param-bg_2);
+	--channeltextarea-background: var(--param-bg_3);
+	--chat-input-container-background: var(--param-bg_3);
+	--embed-background: var(--param-bg_3);
+	--embed-background-alternate: var(--param-bg_3);
+	--background-code: var(--param-accent)14; /* derived: no code token in the json */
+	--brand-500: var(--param-accent);
+	--brand-560: var(--param-accent_pressed);
+	--brand-600: #3e0119;
+
+	/* modifiers, mentions */
+	--interactive-background-hover: var(--param-bg_5)66;
+	--interactive-background-active: var(--param-bg_5);
+	--interactive-background-selected: var(--param-accent);
+	--background-mod-muted: var(--param-bg_5)1a;
+	--background-mod-subtle: var(--param-bg_5)33;
+	--background-mod-normal: var(--param-bg_5)66;
+	--background-mod-strong: var(--param-bg_5);
+	--background-modifier-accent: var(--param-accent);
+	--message-background-hover: var(--param-bg_4)4d;
+	--message-mentioned-background-default: var(--param-accent)33;
+	--message-mentioned-background-hover: var(--param-accent)4d;
+	--message-highlight-background-default: var(--param-accent)29; /* derived */
+	--message-highlight-background-hover: var(--param-accent)1f; /* derived */
+	--mention-background: var(--param-accent)4d;
+	--mention-foreground: var(--param-on_accent);
+	--redesign-input-control-selected: var(--param-accent);
+
+	/* text */
+	--text-strong: var(--param-text_1);
+	--text-default: var(--param-text_1);
+	--text-muted: var(--param-text_2);
+	--text-subtle: #8d7076; /* PRIMARY_360 */
+	--header-primary: var(--param-text_1);
+	--header-secondary: var(--param-text_2);
+	--channels-default: var(--param-text_2);
+	--channel-icon: var(--param-on_accent);
+	--chat-text-muted: var(--param-text_3);
+	--channel-text-area-placeholder: var(--param-text_3);
+	--input-placeholder-text-default: var(--param-text_2);
+	--input-text-default: var(--param-text_1);
+	--text-link: var(--param-link);
+	--text-brand: var(--param-accent_text);
+	--text-overlay-light: var(--param-on_accent);
+	--textbox-markdown-syntax: var(--param-text_2);
+	--spine-default: var(--param-text_3);
+
+	/* interactive, icons */
+	--interactive-text-default: var(--param-on_accent);
+	--interactive-text-hover: var(--param-text_1);
+	--interactive-text-active: #ffffff;
+	--interactive-muted: var(--param-text_3);
+	--interactive-icon-default: var(--param-on_accent);
+	--interactive-icon-hover: var(--param-text_1);
+	--interactive-icon-active: var(--param-on_accent);
+	--icon-default: var(--param-on_accent);
+	--icon-strong: var(--param-on_accent);
+	--icon-muted: var(--param-text_2);
+	--icon-subtle: #8d7076;
+	--icon-link: var(--param-on_accent);
+
+	/* borders */
+	--border-subtle: var(--param-bg_5)80;
+	--border-normal: var(--param-bg_5);
+	--border-strong: var(--param-bg_5);
+	--border-muted: var(--param-bg_5)4d;
+	--border-faint: var(--param-bg_5)33;
+	--app-frame-border: var(--param-bg_5)33;
+	--input-border-default: var(--param-bg_5)66;
+	--input-border-hover: var(--param-bg_5);
+	--input-border-active: var(--param-accent);
+	--border-focus: var(--param-accent);
+
+	/* scrollbars */
+	--scrollbar-thin-thumb: var(--param-bg_5);
+	--scrollbar-thin-track: #00000000;
+	--scrollbar-auto-thumb: #514346;
+	--scrollbar-auto-track: var(--param-bg_1);
+
+	/* primary buttons */
+	--control-primary-background-default: var(--param-accent);
+	--control-primary-background-hover: #63283a; /* derived: midpoint to pressed */
+	--control-primary-background-active: var(--param-accent_pressed);
+	--control-primary-border-default: var(--param-accent);
+	--control-primary-border-hover: var(--param-accent);
+	--control-primary-border-active: var(--param-accent_pressed);
+	--control-primary-text-default: var(--param-on_accent);
+	--control-brand-foreground: var(--param-on_accent);
+	--control-brand-foreground-new: var(--param-on_accent);
+	--chat-input-send-button-active-background: var(--param-accent);
+	--chat-input-send-button-icon-active-tint: var(--param-on_accent);
+
+	/* secondary buttons */
+	--control-secondary-background-default: var(--param-neutral);
+	--control-secondary-background-hover: var(--param-neutral_pressed);
+	--control-secondary-background-active: var(--param-neutral_pressed);
+	--control-secondary-border-default: var(--param-neutral);
+	--control-secondary-border-active: var(--param-neutral_pressed);
+	--control-secondary-text-default: var(--param-on_accent);
+	--control-icon-only-background-active: var(--param-neutral_pressed);
+	--control-icon-only-icon-default: var(--param-on_accent);
+	--control-icon-only-icon-active: var(--param-on_accent);
+	--chat-input-action-button-background: var(--param-neutral);
+	--chat-input-action-button-icon-default-tint: var(--param-on_accent);
+	--chat-input-icon-default-tint: var(--param-on_accent);
+	--mobile-legacy-button-secondary-border-default: var(--param-neutral);
+
+	/* danger buttons */
+	--control-critical-primary-background-default: var(--param-danger_bg);
+	--control-critical-primary-background-hover: #830008; /* derived */
+	--control-critical-primary-background-active: var(--param-danger_pressed);
+	--control-critical-primary-border-default: var(--param-danger_bg);
+	--control-critical-primary-border-active: var(--param-danger_pressed);
+	--control-critical-primary-text-default: var(--param-on_danger);
+	--control-critical-secondary-text-default: var(--param-danger);
+
+	/* connected / positive buttons */
+	--control-connected-background-default: var(--param-positive_bg);
+	--control-connected-background-active: var(--param-positive_pressed);
+	--control-connected-border-default: var(--param-positive_bg);
+	--control-connected-border-active: var(--param-positive_pressed);
+	--control-connected-text-default: var(--param-on_positive);
+
+	/* overlay buttons, kept dark like the json */
+	--control-overlay-primary-background-default: var(--param-bg_3);
+	--control-overlay-primary-background-active: var(--param-bg_4);
+	--control-overlay-primary-border-default: var(--param-bg_3);
+	--control-overlay-primary-text-default: var(--param-on_accent);
+
+	/* switches, checkboxes, radios, sliders */
+	--switch-background-selected-default: var(--param-accent);
+	--switch-background-selected-hover: var(--param-accent);
+	--switch-border-selected-default: var(--param-accent);
+	--switch-thumb-background-selected-default: var(--param-on_accent);
+	--switch-thumb-icon-active: var(--param-accent);
+	--checkbox-background-selected-default: var(--param-accent);
+	--checkbox-border-selected-default: var(--param-accent);
+	--checkbox-icon-active: var(--param-on_accent);
+	--radio-background-selected-default: var(--param-accent);
+	--radio-foreground-active: var(--param-accent);
+	--radio-thumb-background-active: var(--param-on_accent);
+	--slider-indicator-background: var(--param-accent);
+	--slider-track-background: var(--param-bg_5);
+	--progressbar-indicator-background: var(--param-accent);
+	--progressbar-track-background: var(--param-bg_5);
+
+	/* badges */
+	--badge-primary-background: var(--param-accent);
+	--badge-primary-border: var(--param-accent);
+	--badge-primary-text: var(--param-on_accent);
+	--badge-notification-background: var(--param-danger_bg);
+	--badge-notification-text: var(--param-on_danger);
+	--background-feedback-notification: var(--param-danger_bg);
+
+	/* feedback, status */
+	--text-feedback-critical: var(--param-danger);
+	--icon-feedback-critical: var(--param-danger);
+	--background-feedback-critical: var(--param-danger_bg);
+	--border-feedback-critical: var(--param-danger);
+	--status-danger: var(--param-danger);
+	--text-feedback-positive: var(--param-positive);
+	--icon-feedback-positive: var(--param-positive);
+	--background-feedback-positive: var(--param-positive_bg);
+	--status-positive: var(--param-positive);
+	--text-feedback-warning: var(--param-warning);
+	--icon-feedback-warning: var(--param-warning);
+	--status-warning: var(--param-warning);
+
+	/* reactions, derived from accent */
+	--reaction-background-reacted-default: var(--param-accent)33;
+	--reaction-background-reacted-hover: var(--param-accent)4d;
+	--reaction-border-reacted-default: var(--param-accent);
+	--reaction-text-reacted-default: var(--param-on_accent);
+
+	/* mobile-only tokens from the source json */
+	--mobile-text-heading-primary: var(--param-text_1);
+	--redesign-channel-name-text: #ffffff;
+	--redesign-channel-name-muted-text: var(--param-text_2);
+	--channel-background-default: var(--param-bg_1);
+	--card-border-default: var(--param-bg_5);
+	--tab-label-text-default: #e3bdc4;
+	--tab-label-text-focused: var(--param-accent_pressed);
+	--tab-bar-background: var(--param-neutral);
+	--mobile-segmented-control-background: var(--param-neutral);
+	--mobile-segmented-control-indicator-background: #e3bdc4;
+	--mobile-guildbar-icon-background-default: var(--param-neutral);
+	--mobile-guildbar-icon-default: var(--param-on_accent);
+	--mobile-unreadbar-text-default: var(--param-on_accent);
+	--mobile-chat-new-message-text: var(--param-danger);
+	--mobile-chat-new-message-border: var(--param-danger);
+	--redesign-button-tertiary-background: #5e4123;
+	--redesign-button-tertiary-text: #ffdcbe;
+	--redesign-button-tertiary-pressed-background: #513519;
+}
